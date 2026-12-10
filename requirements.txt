@@ -1,0 +1,6 @@
+pandas
+streamlit
+plotly
+mysql-connector-python
+sqlalchemy
+pymysql
